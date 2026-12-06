@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toán 4 - Bài 2: Đường thẳng song song (Tiết 1)</title>
+  <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { margin: 0; background: #fffaf0; color: #1e293b; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+      gap: 10px; padding: 12px 18px; background: #ffffff; border-bottom: 2px solid #fde68a;
+    }
+    .title-group { font-weight: bold; font-size: 16px; color: #9a3412; }
+    .actions button {
+      border: 1px solid #f59e0b; background: #fef3c7; color: #78350f;
+      padding: 7px 12px; border-radius: 8px; font-weight: bold; cursor: pointer;
+    }
+    .actions button.primary { background: #f59e0b; color: #ffffff; }
+    .hero {
+      margin: 16px; padding: 20px; border-radius: 16px;
+      background: linear-gradient(135deg, #f97316, #fbbf24); color: #ffffff;
+    }
+    .hero h1 { margin: 6px 0 8px; font-size: 24px; }
+    .tabs {
+      display: flex; gap: 8px; flex-wrap: wrap; margin: 0 16px 16px;
+    }
+    .tab-btn {
+      border: 1px solid #fcd34d; background: #ffffff; color: #92400e;
+      padding: 8px 14px; border-radius: 999px; font-weight: bold; cursor: pointer;
+    }
+    .tab-btn.active { background: #f59e0b; color: #ffffff; border-color: #f59e0b; }
+    .panel {
+      display: none; margin: 0 16px 24px; padding: 18px;
+      background: #ffffff; border-radius: 14px; border: 1px solid #fde68a;
+    }
+    .panel.active { display: block; }
+    .vr-box { width: 100%; height: 420px; border-radius: 12px; overflow: hidden; margin: 12px 0; }
+    .controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 10px 0; }
+    .q-box { margin-bottom: 16px; padding: 12px; border-radius: 10px; background: #fffbeb; }
+    .q-box button {
+      margin: 6px 6px 0 0; padding: 8px 12px; border-radius: 8px;
+      border: 1px solid #d97706; background: #ffffff; cursor: pointer; font-weight: bold;
+    }
+    .feedback { margin-top: 8px; font-weight: bold; color: #15803d; }
+    pre {
+      background: #f8fafc; padding: 12px; border-radius: 10px;
+      border: 1px solid #e2e8f0; white-space: pre
